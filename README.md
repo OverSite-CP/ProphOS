@@ -54,7 +54,7 @@ See the [user guide](../../wiki) for each one.
 
 | Where | What you get | Updates |
 |:--|:--|:--|
-| **Microsoft Store** | Coming in December 2026 | By the Store |
+| **Microsoft Store** | Coming soon (version 1.0.3, without the AI assistant) | By the Store |
 | **Signed download** | `ProphOS-Setup-<version>.exe` from the [Releases](../../releases) page or OverSite's download page, signed by OVERSITE PTE. LTD., with its SHA-256 checksum | ProphOS checks and updates itself (an IT administrator can turn this off) |
 
 Both are the same app. Install one, not both. To check a downloaded installer, compare its

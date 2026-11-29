@@ -9,9 +9,56 @@ those are summarised below by month.
 
 ---
 
+## 1.0.3 (November 2026)
+
+The first version on the Microsoft Store, and an update for the website copy. The AI assistant
+is in the website copy only, for invited users; the Microsoft Store copy does not include it.
+
+- **Save as XML.** Integrate › **Save as XML…** writes the programme as an XML schedule file, one
+  project with ProphOS's scheduled dates. It first checks for what an import would refuse (blank or
+  repeated IDs, blank codes, names that are too long, unnamed calendars, characters the file cannot
+  carry and more), fixes them on a copy with your approval, and shows that no date has moved.
+  Baselines are not written to the XML file; save a baseline as its own file if you need it.
+
+- **AI assistant (trial, by invitation), website copy only.**
+  - **Edits straight into a scenario.** Where a project allows proposed edits, the assistant's
+    first proposal makes its own what-if scenario, named "AIA: …"; when there is more than one
+    reasonable way, each option gets its own scenario to compare. Every proposal says why, with
+    figures. Main is never changed.
+  - **All the programme's data.** When you share the programme, the assistant can read resource
+    assignments, units and costs, expenses, activity codes and user fields as well as dates,
+    float and logic, and check resource loading per week or month and cost by WBS, resource or
+    category.
+  - **Float paths.** Ask for a critical path or float path analysis and the assistant runs
+    Analyse › Multiple Float Paths, shows the paths on the Analyse tab and, if you ask, saves a
+    float path report as a PDF where you choose. Nothing in the programme changes.
+
+## 1.0.2 (November 2026)
+
+An update for the website copy, for the early-access group: the first trial of the AI assistant.
+
+- **AI assistant (trial, by invitation).** A small group of early-access users is trying an AI
+  assistant under **Administer › AI assistant**. OverSite switches it on person by person; for
+  everyone else nothing appears.
+  - **What it can see.** Your company's administrators decide, per company, region, client or
+    project, whether the assistant is **Off** (the default), may **Read**, or may **Propose
+    edits**. Nothing from a project that is Off is ever sent. Where it may read, and only when you
+    choose a sharing tab in the panel, it is given a short summary of the programme (changes
+    against the baseline, the driving path and failing checks) and may look up activities it
+    needs to answer you.
+  - **Edits only in a scenario.** Where a project allows it, **Try it in a scenario** lets the
+    assistant propose changes in a what-if branch, each with its reason. Main is never changed;
+    you review the branch and choose what goes in, and can undo each set.
+  - **Project documents.** Each project has a **Documents** folder for its scope, cost plan,
+    resource lists and drawings. **Review with AI** summarises them into a project brief that the
+    assistant uses, for projects open to AI.
+  - **Where it goes.** Your questions, and whatever you choose to share, are sent through
+    OverSite's service to Anthropic, the maker of the Claude models, to write the answer.
+    OverSite's service keeps no conversation text, only usage counts.
+
 ## 1.0.1 (November 2026)
 
-The first update for the early-access group, and the version going to the Microsoft Store.
+The first update for the early-access group.
 
 - **Expand and collapse the WBS from the keyboard and the right-click menu.** **Numpad +** and
   **Numpad −** (or **Alt+Shift+Right** and **Alt+Shift+Left**) open and fold the selected WBS
